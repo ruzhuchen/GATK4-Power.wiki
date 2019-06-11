@@ -13,7 +13,7 @@ IBM high performance data and analytics (HPDA) solution architecture for healthc
 The HPDA solution leverages the power of high-performance computing and data storage for next generation sequencing data analysis, by providing
 * **_High performance and scalability_**: Power9 system built for data-centric, memory intensive workloads, including state-of-the-art I/O subsystem. The AC922 and LC922 models running with little endian Linux operation system that can be configured with 4 SMTs/core, GPUs and IBM GPFS to accelerate and scale up application performance.
 * **_Interoperability and manageability_**: IBM Spectrum™ LSF, Spectrum™ Discovery and Spectrum™ Scale help data management, discovery, provenance and data sharing locally or in cloud environment.
-* **_Usability and complexity avoidanc_**e: with IBM Cloud Private (ICP) and IBM Spectrum™ Storage suite, it provides easy-to-use orchestration environment and application portability for various users.
+* **_Usability and complexity avoidance_**: with IBM Cloud Private (ICP) and IBM Spectrum™ Storage suite, it provides easy-to-use orchestration environment and application portability for various users.
 * **_Security and governance_**: IBM Power system and IBM Spectrum™ Computing handle complexity data security and policies.
 
 
