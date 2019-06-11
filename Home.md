@@ -11,5 +11,5 @@ The HPDA solution leverages the power of high-performance computing and data sto
 * Interoperability and manageability: IBM Spectrum™ LSF, Spectrum™ Discovery and Spectrum™ Scale help data management, discovery, provenance and data sharing locally or in cloud environment.
 * Usability and complexity avoidance: with IBM Cloud Private (ICP) and IBM Spectrum™ Storage suite, it provides easy-to-use orchestration environment and application portability for various users.
 * Security and governance: IBM Power system and IBM Spectrum™ Computing handle complexity data security and policies.
-
+[[https://github.com/ruzhuchen/NGS/blob/master/images/hcls_hpda.png]]
 
